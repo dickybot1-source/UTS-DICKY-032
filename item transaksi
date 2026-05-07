@@ -1,0 +1,13 @@
+class item transaksi{
+    produk produk;
+    int jumalah;
+
+    public item transaksi(produk produk,int jumlah){
+        this.produk = produk;
+        this.jumlah = jumlah;
+    }
+    
+    public double getSubHarga (){
+        return SubHarga;
+    }
+}

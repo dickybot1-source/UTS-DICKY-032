@@ -1,0 +1,15 @@
+class Produk {
+    int id;
+    String nama;
+    double harga;
+
+    public Produk(int id, String nama, double harga) {
+        this.id = id;
+        this.nama = nama;
+        this.harga = harga;
+    }
+
+    public double getHarga() {
+        return harga;
+    }
+}

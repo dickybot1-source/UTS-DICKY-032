@@ -1,0 +1,21 @@
+class Kasir {
+    int idKasir;
+    String nama;
+
+    public Kasir(int idKasir, String nama) {
+        this.idKasir = idKasir;
+        this.nama = nama;
+    }
+
+    public void prosesTransaksi(Transaksi transaksi, double bayar) {
+        double total = transaksi.hitungTotal();
+
+        System.out.println("Total Belanja: " + total);
+
+        Pembayaran pembayaran = new pembayaran (total barang);
+        double total =  transaksi.hitungtotal();
+
+        System.out.ptintln("")
+        
+    }
+}

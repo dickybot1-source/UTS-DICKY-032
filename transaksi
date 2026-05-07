@@ -1,0 +1,28 @@
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.List;
+
+class Transaksi {
+    int id;
+    Date tanggal;
+    List<ItemTransaksi> daftarItem;
+
+    public Transaksi(int id) {
+        this.id = id;
+        this.tanggal = new Date();
+        this.daftarItem = new ArrayList<>();
+    }
+
+    public void tambahItem(Produk produk, int jumlah) {
+        ItemTransaksi item = new ItemTransaksi(produk, jumlah);
+        daftarItem.add(item);
+    }
+
+    public double hitungTotal() {
+        double total = 0;
+        for (ItemTransaksi item : daftarItem) {
+            total += item.getSubtotal();
+        }
+        return total;
+    }
+}
